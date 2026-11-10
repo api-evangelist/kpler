@@ -99,6 +99,12 @@ Postman and Open Collection request collections.
 - [Kpler Direct Access Aggregations Authentication API](https://apis.io/collections/kpler/open-kpler-authentication-api/)
 - [Kpler Direct Access Aggregations Facts API](https://apis.io/collections/kpler/open-kpler-facts-api/)
 
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Kpler API Rules](https://apis.io/rules/kpler/kpler-rules/)
+
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
@@ -130,10 +136,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.kpler.com)
 - [Documentation](https://developers.kpler.com/)
+- [Getting started](https://help.kpler.com/en/collections/2042998-getting-started)
+- [Pricing](https://www.kpler.com/internal/pricing-calculator)
+- [Support](https://help.kpler.com/en/)
+- [Blog](https://www.kpler.com/resources/blog)
+- [Terms of service](https://www.kpler.com/company/terms-of-use)
+- [GitHub](https://github.com/Kpler)
+- [Status](https://status.kpler.com/)
 
 ## API Evangelist rating
 
-**Kin Score 28.2** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.2** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -144,7 +157,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 38.1 |
 | Access clarity | 7.9 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 19.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -167,6 +180,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
 
 **Regulatory alignment 9.8** — Energy & Utilities
 
